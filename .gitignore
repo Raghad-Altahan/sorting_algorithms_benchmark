@@ -19,3 +19,4 @@ x64/
 # Operating system files
 Thumbs.db
 .DS_Store
+sorting_algorithms_benchmark/
