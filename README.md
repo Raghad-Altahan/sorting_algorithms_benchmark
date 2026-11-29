@@ -1,9 +1,12 @@
 # Sorting Algorithms Benchmark
-![Java](https://img.shields.io/badge/Java-Programming-orange)
-![UML](https://img.shields.io/badge/UML-System%20Modeling-blue)
-![REST](https://img.shields.io/badge/API-JAX--RS-green)
-![Status](https://img.shields.io/badge/Status-Academic%20Prototype-lightgrey)
 
+![C](https://img.shields.io/badge/C-Programming-blue)
+![Algorithms](https://img.shields.io/badge/Algorithms-Sorting-orange)
+![Data Structures](https://img.shields.io/badge/Data_Structures-Arrays-purple)
+![Memory Management](https://img.shields.io/badge/Memory-Management-green)
+![Recursion](https://img.shields.io/badge/Recursion-Divide_and_Conquer-orange)
+![Complexity](https://img.shields.io/badge/Analysis-Time_Complexity-red)
+![Benchmarking](https://img.shields.io/badge/Performance-Benchmarking-blue)
 ## Overview
 
 This project implements and analyzes six classical sorting algorithms in C. It was originally developed as part of the Algorithms and Data Structures laboratory coursework during my Information Engineering studies.
