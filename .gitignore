@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Build directories
+build/
+Debug/
+Release/
+x64/
+
+# IDE configuration
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Operating system files
+Thumbs.db
+.DS_Store
