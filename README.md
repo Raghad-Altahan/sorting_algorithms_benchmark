@@ -1,4 +1,8 @@
 # Sorting Algorithms Benchmark
+![Java](https://img.shields.io/badge/Java-Programming-orange)
+![UML](https://img.shields.io/badge/UML-System%20Modeling-blue)
+![REST](https://img.shields.io/badge/API-JAX--RS-green)
+![Status](https://img.shields.io/badge/Status-Academic%20Prototype-lightgrey)
 
 ## Overview
 
